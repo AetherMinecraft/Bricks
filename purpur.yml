@@ -1,7 +1,7 @@
 format: kiln.brick/v1
 metadata:
-  id: paper
-  name: Paper
+  id: purpur
+  name: Purpur
   description: Fast, plugin-compatible Minecraft server for most projects.
   game: Minecraft
   author: Kiln
@@ -10,7 +10,7 @@ variables:
   version:
     type: string
     label: Minecraft version
-    description: Paper release to install.
+    description: Purpur release to install.
     required: true
     default: "1.21.11"
     rules: { pattern: "^[0-9]+(?:\\.[0-9]+){1,2}$", maxLength: 32 }
