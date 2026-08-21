@@ -2,6 +2,6 @@ format: kiln.catalog/v1
 name: Aether
 author: AetherMinecraft
 docs: "https://github.com/AetherMinecraft/Bricks"
-support: "https://discord.gg/KCJe5BfzyM"
+support: "https://aethersmp.com"
 recipes:
   - recipes/purpur.yml
